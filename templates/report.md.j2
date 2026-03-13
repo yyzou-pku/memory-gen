@@ -1,0 +1,20 @@
+# Memory Mapping Report
+
+{% for entry in entries %}
+## `{{ entry.module_name }}`
+
+- Logical shape: `{{ entry.logical_shape }}`
+- Physical macros: {% for macro in entry.physical_macros %}`{{ macro }}`{% if not loop.last %}, {% endif %}{% endfor %}
+- Instances: `{{ entry.instances }}`
+- Depth banks: `{{ entry.depth_banks }}`
+- Width lanes: `{{ entry.width_lanes }}`
+- Width-for-depth pack factor: `{{ entry.pack_factor }}`
+- Waste bits: `{{ entry.waste_bits }}`
+- Padding bits: `{{ entry.padding_bits }}`
+{% if entry.notes %}
+{% for note in entry.notes %}
+- Note: {{ note }}
+{% endfor %}
+{% endif %}
+
+{% endfor %}

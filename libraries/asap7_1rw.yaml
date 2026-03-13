@@ -1,0 +1,51 @@
+defaults:
+  connections:
+    CE: ${rw_clk}
+    WEB: "~(${write_enable})"
+    OEB: "~(${read_enable})"
+    CSB: "~(${enable})"
+    A: ${addr}
+    I: ${din}
+    O: ${dout}
+
+macros:
+  - name: SRAM1RW64x21
+    depth: 64
+    width: 21
+    masked: false
+    mask_granularity:
+  - name: SRAM1RW64x22
+    depth: 64
+    width: 22
+    masked: false
+    mask_granularity:
+  - name: SRAM1RW128x22
+    depth: 128
+    width: 22
+    masked: false
+    mask_granularity:
+  - name: SRAM1RW256x32
+    depth: 256
+    width: 32
+    masked: false
+    mask_granularity:
+  - name: SRAM1RW256x64
+    depth: 256
+    width: 64
+    masked: false
+    mask_granularity:
+  - name: SRAM1RW256x128
+    depth: 256
+    width: 128
+    masked: false
+    mask_granularity:
+  - name: SRAM1RW512x128
+    depth: 512
+    width: 128
+    masked: false
+    mask_granularity:
+  - name: SRAM1RW1024x64
+    depth: 1024
+    width: 64
+    masked: false
+    mask_granularity:

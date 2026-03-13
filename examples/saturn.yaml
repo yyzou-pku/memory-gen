@@ -1,0 +1,11 @@
+seq_mems: saturn_seq_mems.json
+library: sram22_sky130.yaml
+
+generation:
+  output_verilog: saturn_seq_mems_wrappers.sv
+  output_report: saturn_seq_mems_report.md
+  banner: "Generated from saturn seq_mems.json."
+
+search:
+  enable_width_to_depth: true
+  enable_depth_for_width_prefix: true

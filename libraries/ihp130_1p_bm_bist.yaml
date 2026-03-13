@@ -1,0 +1,71 @@
+defaults:
+  connections:
+    A_CLK: ${rw_clk}
+    A_MEN: ${enable}
+    A_WEN: ${write_enable}
+    A_REN: ${read_enable}
+    A_ADDR: ${addr}
+    A_DIN: ${din}
+    A_DLY: "1'b0"
+    A_DOUT: ${dout}
+    A_BM: ${wmask}
+    A_BIST_CLK: "1'b0"
+    A_BIST_EN: "1'b0"
+    A_BIST_MEN: "1'b0"
+    A_BIST_WEN: "1'b0"
+    A_BIST_REN: "1'b0"
+    A_BIST_ADDR: ${addr}
+    A_BIST_DIN: ${din}
+    A_BIST_BM: ${wmask}
+
+macros:
+  - name: RM_IHPSG13_1P_64x64_c2_bm_bist
+    depth: 64
+    width: 64
+    masked: true
+    mask_granularity: 1
+  - name: RM_IHPSG13_1P_256x48_c2_bm_bist
+    depth: 256
+    width: 48
+    masked: true
+    mask_granularity: 1
+  - name: RM_IHPSG13_1P_256x64_c2_bm_bist
+    depth: 256
+    width: 64
+    masked: true
+    mask_granularity: 1
+  - name: RM_IHPSG13_1P_512x64_c2_bm_bist
+    depth: 512
+    width: 64
+    masked: true
+    mask_granularity: 1
+  - name: RM_IHPSG13_1P_1024x8_c2_bm_bist
+    depth: 1024
+    width: 8
+    masked: true
+    mask_granularity: 1
+  - name: RM_IHPSG13_1P_1024x16_c2_bm_bist
+    depth: 1024
+    width: 16
+    masked: true
+    mask_granularity: 1
+  - name: RM_IHPSG13_1P_1024x64_c2_bm_bist
+    depth: 1024
+    width: 64
+    masked: true
+    mask_granularity: 1
+  - name: RM_IHPSG13_1P_2048x64_c2_bm_bist
+    depth: 2048
+    width: 64
+    masked: true
+    mask_granularity: 1
+  - name: RM_IHPSG13_1P_4096x8_c3_bm_bist
+    depth: 4096
+    width: 8
+    masked: true
+    mask_granularity: 1
+  - name: RM_IHPSG13_1P_4096x16_c3_bm_bist
+    depth: 4096
+    width: 16
+    masked: true
+    mask_granularity: 1
